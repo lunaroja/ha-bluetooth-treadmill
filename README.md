@@ -8,11 +8,17 @@ Assistant’s Bluetooth adapters and connectable ESPHome Bluetooth proxies.
 | ProForm 505 CST (PFTL60916) | Speed and incline settings, console mode, elapsed time, distance, console calories, average incline | Start, Stop, speed and incline | Existing hardware-tested profile |
 | PitPat-T01 / Superun BA06-B1 | Belt speed, target speed, console mode, elapsed time, distance, calories, steps | Bluetooth session | Experimental. Synthetic protocol and integration tests |
 
-## Setup
+## Install
 
-Install as a custom integration from **Settings → Marketplace**, or copy
-`custom_components/proform_ble` into your Home Assistant configuration directory
-under `custom_components` and restart.
+[![Open the repository in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=lunaroja&repository=ha-bluetooth-treadmill&category=integration)
+
+Open the link, add the custom repository, and install **Bluetooth Treadmill**.
+On installations with HACS, [open it in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=lunaroja&repository=ha-bluetooth-treadmill&category=integration).
+For a manual install, open the [latest release](https://github.com/lunaroja/ha-bluetooth-treadmill/releases/latest),
+download its source archive, then copy `custom_components/proform_ble` into your
+Home Assistant configuration directory under `custom_components` and restart.
+
+## Setup
 
 Wake the treadmill and release any other app's Bluetooth connection. In
 **Settings → Devices & services → Add integration**, choose **Bluetooth
