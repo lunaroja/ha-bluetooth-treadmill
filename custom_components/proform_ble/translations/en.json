@@ -1,0 +1,26 @@
+{
+  "title": "Bluetooth Treadmill",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Bluetooth treadmill",
+        "description": "Inspect reads services and then disconnects. To add a device, select monitor and enter the model number from its label. Bluetooth stays disconnected until you enable a session. {detail}",
+        "data": {
+          "address": "Treadmill",
+          "mode": "Inspect or monitor",
+          "receiver": "Bluetooth receiver",
+          "model": "Model number (required to add a treadmill)"
+        }
+      }
+    },
+    "error": {
+      "not_available": "The treadmill is no longer available.",
+      "cannot_connect": "Could not complete Bluetooth inspection. No control commands were sent.",
+      "model_mismatch": "Confirm the supported model number printed on the treadmill."
+    },
+    "abort": {
+      "no_devices_found": "No supported connectable treadmill was found.",
+      "inspection_complete": "Inspection finished and the connection was closed. No configuration entry was created. Details: {details}"
+    }
+  }
+}

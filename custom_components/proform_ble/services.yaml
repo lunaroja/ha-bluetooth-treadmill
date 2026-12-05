@@ -1,0 +1,30 @@
+pause_workout:
+  name: Pause workout
+  description: Request Paused mode and zero speed. Requires fresh telemetry and enabled controls; confirms both for three seconds. This is not a physical Stop key event.
+  fields:
+    config_entry_id:
+      name: Treadmill
+      description: Required when multiple compatible treadmills are loaded.
+      selector:
+        config_entry:
+          integration: proform_ble
+show_workout_summary:
+  name: Show workout summary
+  description: Request Summary from a stopped paused workout. Requires fresh telemetry and enabled controls; confirms Summary and zero speed for three seconds.
+  fields:
+    config_entry_id:
+      name: Treadmill
+      description: Required when multiple compatible treadmills are loaded.
+      selector:
+        config_entry:
+          integration: proform_ble
+quick_speed_at_1_mph:
+  name: Quick Speed test at 1 mph
+  description: Send only the fixed 1.60 km/h speed target from stopped Idle, Paused or Summary, without the Start reset/mode sequence. Requires fresh telemetry and enabled controls. Confirms the reported target, not independently measured belt motion or physical-key equivalence.
+  fields:
+    config_entry_id:
+      name: Treadmill
+      description: Required when multiple compatible treadmills are loaded.
+      selector:
+        config_entry:
+          integration: proform_ble
